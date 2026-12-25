@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>カリキュラム・プレクサス | 3D科目ネットワーク</title>
+  <meta name="color-scheme" content="dark" />
+  <link rel="stylesheet" href="./styles.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="scene-container" class="scene-container" aria-label="3D科目プレクサス空間"></div>
+  <canvas id="label-canvas" class="label-canvas" aria-hidden="true"></canvas>
+
+  <!-- 上部中央：3D / 2D 表現切り替えバー -->
+  <div class="view-switcher" role="group" aria-label="表示モード切替">
+    <div class="segmented view-segmented">
+      <button id="view-3d-btn" class="seg-btn active" type="button" aria-pressed="true">3D プレクサス</button>
+      <button id="view-2d-btn" class="seg-btn" type="button" aria-pressed="false">2D マップ</button>
+    </div>
+    <div id="axis-2d-wrap" class="axis-2d-wrap" hidden role="group" aria-label="2D横軸の種別切替">
+      <span class="axis-2d-label">横軸:</span>
+      <button id="axis-field-btn" class="seg-btn mini-seg active" type="button" aria-pressed="true">分野</button>
+      <button id="axis-requirement-btn" class="seg-btn mini-seg" type="button" aria-pressed="false">区分</button>
+    </div>
+  </div>
+
+  <!-- 左サイド：タグフィルタ・設定パネル -->
+  <aside id="control-panel" class="panel control-panel" aria-label="科目タグフィルタ">
+    <div class="panel-header">
+      <div class="title-block">
+        <h1 class="app-title">カリキュラム・プレクサス</h1>
+        <p class="app-subtitle">タグを選ぶと該当科目が中心へ集まります</p>
+      </div>
+      <button
+        id="toggle-panel-btn"
+        class="icon-btn"
+        type="button"
+        aria-expanded="true"
+        aria-controls="control-body"
+        aria-label="フィルタパネルを折りたたむ"
+        title="パネル開閉"
+      >
+        <span aria-hidden="true">−</span>
+      </button>
+    </div>
+
+    <div id="control-body" class="control-body">
+      <div class="stats-row">
+        <div class="match-count" aria-live="polite">
+          該当 <span id="match-count-num" class="stat-num">0</span> / <span id="total-count-num">0</span> 科目
+        </div>
+        <div class="mini-actions">
+          <button id="clear-tags-btn" class="text-btn" type="button">選択クリア</button>
+          <button id="reset-view-btn" class="text-btn" type="button">視点リセット</button>
+        </div>
+      </div>
+
+      <div class="search-wrap">
+        <label for="search-input" class="visually-hidden">科目名を検索</label>
+        <input
+          id="search-input"
+          class="search-input"
+          type="search"
+          placeholder="科目名・概要で検索…"
+          autocomplete="off"
+        />
+      </div>
+
+      <div class="mode-row" role="group" aria-label="複数タグの判定方法">
+        <span class="control-label">複数条件</span>
+        <div class="segmented">
+          <button id="mode-and" class="seg-btn active" type="button" aria-pressed="true" title="異なるタグ種類どうしはAND、同じ種類内はOR">グループAND</button>
+          <button id="mode-or" class="seg-btn" type="button" aria-pressed="false" title="選択したタグのいずれかを含む科目を表示">いずれかOR</button>
+        </div>
+      </div>
+
+      <div id="tag-groups" class="tag-groups"></div>
+
+      <section class="settings-section" aria-label="接続線の表示設定">
+        <div class="slider-header">
+          <label for="threshold-slider" class="control-label">線の共通タグ最小数</label>
+          <span id="threshold-value" class="slider-value">4以上</span>
+        </div>
+        <input
+          id="threshold-slider"
+          class="range-input"
+          type="range"
+          min="2"
+          max="5"
+          step="1"
+          value="4"
+        />
+        <div class="slider-meta">
+          <span>接続線: <span id="edge-count-num">0</span> 本</span>
+          <label class="checkbox-label">
+            <input id="toggle-related-edges" type="checkbox" checked />
+            <span>関連科目ライン</span>
+          </label>
+        </div>
+        <div class="slider-meta">
+          <label class="checkbox-label">
+            <input id="toggle-autorotate" type="checkbox" checked />
+            <span>ゆっくり自動回転</span>
+          </label>
+        </div>
+      </section>
+    </div>
+  </aside>
+
+  <!-- 右サイド：科目詳細パネル -->
+  <aside id="detail-panel" class="panel detail-panel" aria-label="選択科目の詳細" hidden>
+    <div id="detail-accent" class="detail-accent"></div>
+    <div class="detail-header">
+      <div>
+        <span id="detail-id" class="detail-id">C001</span>
+        <h2 id="detail-title" class="detail-title">科目名</h2>
+      </div>
+      <button id="close-detail-btn" class="icon-btn" type="button" aria-label="詳細パネルを閉じる" title="閉じる (Esc)">
+        <span aria-hidden="true">×</span>
+      </button>
+    </div>
+
+    <div id="detail-tags" class="detail-tags" aria-label="この科目のタグ"></div>
+
+    <div class="detail-metrics">
+      <div class="metric-card">
+        <span class="metric-label">単位数</span>
+        <span id="detail-credits" class="metric-value">2単位</span>
+      </div>
+      <div class="metric-card metric-card-wide">
+        <div class="metric-label-row">
+          <span class="metric-label">重要度スコア</span>
+          <span id="detail-importance" class="metric-value">95</span>
+        </div>
+        <div class="importance-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" id="detail-importance-bar-wrap">
+          <div id="detail-importance-bar" class="importance-bar"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="detail-section">
+      <h3 class="detail-section-title">概要</h3>
+      <p id="detail-summary" class="detail-summary"></p>
+    </div>
+
+    <div class="detail-section">
+      <h3 class="detail-section-title">関連科目</h3>
+      <ul id="detail-related" class="related-list"></ul>
+    </div>
+  </aside>
+
+  <!-- 下部：操作ガイドと分野凡例 -->
+  <footer class="bottom-bar" aria-label="凡例と操作ガイド">
+    <div id="field-legend" class="legend-list" aria-label="分野の色分け凡例"></div>
+    <div id="hint-text" class="hint-text">左ドラッグ: 回転 ・ スクロール: 拡大縮小 ・ クリック: 詳細表示 ・ 右ドラッグ: 移動</div>
+  </footer>
+
+  <!-- ホバー用ツールチップ（最小限） -->
+  <div id="status-toast" class="status-toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- ローディング／エラーオーバーレイ -->
+  <div id="loading-overlay" class="overlay">
+    <div class="overlay-card">
+      <div class="spinner" aria-hidden="true"></div>
+      <p id="loading-message" class="overlay-text">data.json を読み込んでいます…</p>
+      <div id="error-detail" class="error-detail" hidden></div>
+    </div>
+  </div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

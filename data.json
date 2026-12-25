@@ -1,0 +1,2846 @@
+{
+  "meta": {
+    "title": "カリキュラム・プレクサス",
+    "description": "授業科目をタグで絞り込み、重要度と関連性から3D空間に再配置するサンプルデータ（150科目）",
+    "fields": [
+      "情報",
+      "グラフィック",
+      "映像",
+      "造形",
+      "知識"
+    ],
+    "requirements": [
+      "必修",
+      "推奨",
+      "一般",
+      "人間文化基礎科目"
+    ],
+    "years": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "types": [
+      "演習",
+      "講義"
+    ],
+    "terms": [
+      "前期",
+      "後期",
+      "通年"
+    ],
+    "qualifications": [
+      "学芸員資格",
+      "司書資格"
+    ]
+  },
+  "courses": [
+    {
+      "id": "C001",
+      "title": "基礎プログラミング",
+      "requirement": "必修",
+      "year": 1,
+      "field": "情報",
+      "type": "演習",
+      "term": "前期",
+      "credits": 2,
+      "importance": 96,
+      "summary": "変数・制御構造・関数などの基礎を学び、対話的な小作品を制作します。",
+      "relatedIds": [
+        "C005",
+        "C006",
+        "C121",
+        "C125"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C002",
+      "title": "コンピュータリテラシー",
+      "requirement": "人間文化基礎科目",
+      "year": 1,
+      "field": "情報",
+      "type": "講義",
+      "term": "前期",
+      "credits": 2,
+      "importance": 88,
+      "summary": "情報環境、ネットワーク、データ管理の基礎知識を体系的に習得します。",
+      "relatedIds": [
+        "C004",
+        "C008",
+        "C033",
+        "C121"
+      ],
+      "qualifications": [
+        "司書資格"
+      ]
+    },
+    {
+      "id": "C003",
+      "title": "クリエイティブコーディングI",
+      "requirement": "必修",
+      "year": 1,
+      "field": "情報",
+      "type": "演習",
+      "term": "後期",
+      "credits": 2,
+      "importance": 94,
+      "summary": "図形・動き・乱数・音を用いた視覚表現をコードで探求します。",
+      "relatedIds": [
+        "C001",
+        "C004",
+        "C031",
+        "C066"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C004",
+      "title": "情報デザイン概論",
+      "requirement": "必修",
+      "year": 1,
+      "field": "情報",
+      "type": "講義",
+      "term": "前期",
+      "credits": 2,
+      "importance": 92,
+      "summary": "人間と情報の関係を歴史・構造・体験設計の視点から理解します。",
+      "relatedIds": [
+        "C005",
+        "C010",
+        "C064",
+        "C125"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C005",
+      "title": "Web基礎演習",
+      "requirement": "推奨",
+      "year": 1,
+      "field": "情報",
+      "type": "演習",
+      "term": "後期",
+      "credits": 2,
+      "importance": 85,
+      "summary": "HTML・CSS・JavaScriptによる構造化されたWeb表現の基礎を学びます。",
+      "relatedIds": [
+        "C001",
+        "C010",
+        "C062"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C006",
+      "title": "データ表現入門",
+      "requirement": "人間文化基礎科目",
+      "year": 1,
+      "field": "情報",
+      "type": "講義",
+      "term": "後期",
+      "credits": 2,
+      "importance": 64,
+      "summary": "数値・テキスト・画像がデジタルデータとして扱われる仕組みを学びます。",
+      "relatedIds": [
+        "C002",
+        "C005",
+        "C034"
+      ],
+      "qualifications": [
+        "司書資格"
+      ]
+    },
+    {
+      "id": "C007",
+      "title": "アルゴリズムと造形",
+      "requirement": "推奨",
+      "year": 2,
+      "field": "情報",
+      "type": "演習",
+      "term": "前期",
+      "credits": 2,
+      "importance": 82,
+      "summary": "再帰・ノイズ・群知能などを応用したジェネラティブ表現を実践します。",
+      "relatedIds": [
+        "C009",
+        "C013",
+        "C075"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C008",
+      "title": "UI/UXデザイン基礎",
+      "requirement": "必修",
+      "year": 2,
+      "field": "情報",
+      "type": "演習",
+      "term": "前期",
+      "credits": 2,
+      "importance": 91,
+      "summary": "ユーザー調査からワイヤーフレーム、プロトタイピングまでを一貫して学びます。",
+      "relatedIds": [
+        "C012",
+        "C014",
+        "C075",
+        "C121"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C009",
+      "title": "フロントエンド開発演習",
+      "requirement": "推奨",
+      "year": 2,
+      "field": "情報",
+      "type": "演習",
+      "term": "後期",
+      "credits": 2,
+      "importance": 79,
+      "summary": "非同期通信や状態管理を取り入れた動的なWebアプリケーションを開発します。",
+      "relatedIds": [
+        "C010",
+        "C014",
+        "C133"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C010",
+      "title": "フィジカルコンピューティング",
+      "requirement": "推奨",
+      "year": 2,
+      "field": "情報",
+      "type": "演習",
+      "term": "前期",
+      "credits": 2,
+      "importance": 84,
+      "summary": "マイコンと各種センサーを用いて物理空間と連動する作品を制作します。",
+      "relatedIds": [
+        "C007",
+        "C013",
+        "C063"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C011",
+      "title": "データベース基礎",
+      "requirement": "一般",
+      "year": 2,
+      "field": "情報",
+      "type": "講義",
+      "term": "前期",
+      "credits": 2,
+      "importance": 61,
+      "summary": "リレーショナルモデルとSQLの基本、データ設計の考え方を学びます。",
+      "relatedIds": [
+        "C012",
+        "C015",
+        "C135"
+      ],
+      "qualifications": [
+        "司書資格"
+      ]
+    },
+    {
+      "id": "C012",
+      "title": "情報アーキテクチャ",
+      "requirement": "推奨",
+      "year": 2,
+      "field": "情報",
+      "type": "講義",
+      "term": "後期",
+      "credits": 2,
+      "importance": 77,
+      "summary": "複雑な情報を分かりやすく構造化・分類するための理論を学びます。",
+      "relatedIds": [
+        "C009",
+        "C014",
+        "C074"
+      ],
+      "qualifications": [
+        "司書資格"
+      ]
+    },
+    {
+      "id": "C013",
+      "title": "ネットワーク表現論",
+      "requirement": "一般",
+      "year": 2,
+      "field": "情報",
+      "type": "講義",
+      "term": "後期",
+      "credits": 2,
+      "importance": 58,
+      "summary": "インターネットやSNSが生み出すコミュニケーションと表現の変化を考察します。",
+      "relatedIds": [
+        "C011",
+        "C014",
+        "C127"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C014",
+      "title": "データビジュアライゼーション",
+      "requirement": "推奨",
+      "year": 2,
+      "field": "情報",
+      "type": "演習",
+      "term": "後期",
+      "credits": 2,
+      "importance": 83,
+      "summary": "大規模データを読み解き、視覚的に理解しやすいインタラクティブ図表を作ります。",
+      "relatedIds": [
+        "C007",
+        "C008",
+        "C036"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C015",
+      "title": "クリエイティブコーディングII",
+      "requirement": "推奨",
+      "year": 2,
+      "field": "情報",
+      "type": "演習",
+      "term": "通年",
+      "credits": 4,
+      "importance": 86,
+      "summary": "シェーダーやリアルタイム3D描画を取り入れた高度な視覚表現を探求します。",
+      "relatedIds": [
+        "C008",
+        "C012",
+        "C068"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C016",
+      "title": "インタラクションデザイン演習",
+      "requirement": "必修",
+      "year": 3,
+      "field": "情報",
+      "type": "演習",
+      "term": "前期",
+      "credits": 4,
+      "importance": 93,
+      "summary": "身体性と応答性を意識した体験プロトタイプを制作・検証します。",
+      "relatedIds": [
+        "C019",
+        "C023",
+        "C045",
+        "C131"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C017",
+      "title": "リアルタイム3Dグラフィクス",
+      "requirement": "推奨",
+      "year": 3,
+      "field": "情報",
+      "type": "演習",
+      "term": "前期",
+      "credits": 2,
+      "importance": 81,
+      "summary": "WebGLやゲームエンジンを用いた空間表現と光のシミュレーションを学びます。",
+      "relatedIds": [
+        "C021",
+        "C022",
+        "C073"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C018",
+      "title": "AI・機械学習表現演習",
+      "requirement": "推奨",
+      "year": 3,
+      "field": "情報",
+      "type": "演習",
+      "term": "後期",
+      "credits": 2,
+      "importance": 84,
+      "summary": "生成モデルや画像認識を創作ツールとして応用する実験的な制作を行います。",
+      "relatedIds": [
+        "C020",
+        "C025",
+        "C084"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C019",
+      "title": "サウンドプログラミング",
+      "requirement": "一般",
+      "year": 3,
+      "field": "情報",
+      "type": "演習",
+      "term": "前期",
+      "credits": 2,
+      "importance": 66,
+      "summary": "音響合成や空間音響をコードで制御し、音と映像の連動を探求します。",
+      "relatedIds": [
+        "C018",
+        "C023",
+        "C038"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C020",
+      "title": "ヒューマンコンピュータインタラクション",
+      "requirement": "推奨",
+      "year": 3,
+      "field": "情報",
+      "type": "講義",
+      "term": "前期",
+      "credits": 2,
+      "importance": 78,
+      "summary": "認知特性や操作モデルの観点から人と計算機の対話理論を学びます。",
+      "relatedIds": [
+        "C017",
+        "C021",
+        "C080"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C021",
+      "title": "アクセシビリティ設計論",
+      "requirement": "一般",
+      "year": 3,
+      "field": "情報",
+      "type": "講義",
+      "term": "後期",
+      "credits": 2,
+      "importance": 69,
+      "summary": "多様な利用者が快適に使えるデジタル製品の設計原則を習得します。",
+      "relatedIds": [
+        "C018",
+        "C020",
+        "C042"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C022",
+      "title": "XR空間設計演習",
+      "requirement": "推奨",
+      "year": 3,
+      "field": "情報",
+      "type": "演習",
+      "term": "後期",
+      "credits": 2,
+      "importance": 76,
+      "summary": "VR・AR技術を活用した没入型コンテンツの企画と実装を行います。",
+      "relatedIds": [
+        "C019",
+        "C020",
+        "C076"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C023",
+      "title": "プロダクトサービス設計",
+      "requirement": "推奨",
+      "year": 3,
+      "field": "情報",
+      "type": "演習",
+      "term": "通年",
+      "credits": 4,
+      "importance": 82,
+      "summary": "デジタルと物理サービスを横断する継続的な体験設計をチームで実践します。",
+      "relatedIds": [
+        "C016",
+        "C019",
+        "C040"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C024",
+      "title": "情報セキュリティ概論",
+      "requirement": "一般",
+      "year": 3,
+      "field": "情報",
+      "type": "講義",
+      "term": "後期",
+      "credits": 2,
+      "importance": 55,
+      "summary": "暗号化・認証・プライバシー保護など現代の情報社会に必要な知識を学びます。",
+      "relatedIds": [
+        "C021",
+        "C023",
+        "C067"
+      ],
+      "qualifications": [
+        "司書資格"
+      ]
+    },
+    {
+      "id": "C025",
+      "title": "センサーネットワーク実験",
+      "requirement": "一般",
+      "year": 3,
+      "field": "情報",
+      "type": "演習",
+      "term": "後期",
+      "credits": 2,
+      "importance": 62,
+      "summary": "複数デバイスを無線連携させたインスタレーション構築を試みます。",
+      "relatedIds": [
+        "C016",
+        "C021",
+        "C051"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C026",
+      "title": "情報デザイン特別研究I",
+      "requirement": "必修",
+      "year": 4,
+      "field": "情報",
+      "type": "演習",
+      "term": "前期",
+      "credits": 4,
+      "importance": 95,
+      "summary": "卒業制作に向けたテーマ設定・調査・技術検証を集中的に進めます。",
+      "relatedIds": [
+        "C016",
+        "C030",
+        "C055",
+        "C080"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C027",
+      "title": "卒業研究・制作（情報）",
+      "requirement": "必修",
+      "year": 4,
+      "field": "情報",
+      "type": "演習",
+      "term": "通年",
+      "credits": 6,
+      "importance": 99,
+      "summary": "4年間の集大成として独自の情報表現作品を研究・制作・発表します。",
+      "relatedIds": [
+        "C023",
+        "C029",
+        "C055",
+        "C056"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C028",
+      "title": "メディアシステム論",
+      "requirement": "一般",
+      "year": 4,
+      "field": "情報",
+      "type": "講義",
+      "term": "前期",
+      "credits": 2,
+      "importance": 57,
+      "summary": "大規模メディア基盤や分散システムの仕組みと社会的影響を考察します。",
+      "relatedIds": [
+        "C017",
+        "C023",
+        "C077"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C029",
+      "title": "デザインエンジニアリング",
+      "requirement": "推奨",
+      "year": 4,
+      "field": "情報",
+      "type": "演習",
+      "term": "前期",
+      "credits": 2,
+      "importance": 78,
+      "summary": "設計思考と実装力を往復しながら高品質なインタラクティブ製品を試作します。",
+      "relatedIds": [
+        "C016",
+        "C018",
+        "C046"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C030",
+      "title": "オープンソース実践論",
+      "requirement": "一般",
+      "year": 4,
+      "field": "情報",
+      "type": "講義",
+      "term": "後期",
+      "credits": 2,
+      "importance": 52,
+      "summary": "協働開発やライセンス、技術コミュニティのあり方を事例から学びます。",
+      "relatedIds": [
+        "C016",
+        "C017",
+        "C058"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C031",
+      "title": "基礎平面構成",
+      "requirement": "必修",
+      "year": 1,
+      "field": "グラフィック",
+      "type": "演習",
+      "term": "前期",
+      "credits": 2,
+      "importance": 95,
+      "summary": "点・線・面・余白・リズムといった造形言語の基礎を反復演習で体得します。",
+      "relatedIds": [
+        "C035",
+        "C037",
+        "C063",
+        "C094"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C032",
+      "title": "色彩学基礎",
+      "requirement": "人間文化基礎科目",
+      "year": 1,
+      "field": "グラフィック",
+      "type": "講義",
+      "term": "前期",
+      "credits": 2,
+      "importance": 90,
+      "summary": "光の波長や表色系、配色心理など色彩を理論的に扱う基盤を学びます。",
+      "relatedIds": [
+        "C004",
+        "C033",
+        "C037",
+        "C063"
+      ],
+      "qualifications": [
+        "学芸員資格"
+      ]
+    },
+    {
+      "id": "C033",
+      "title": "タイポグラフィI",
+      "requirement": "必修",
+      "year": 1,
+      "field": "グラフィック",
+      "type": "演習",
+      "term": "後期",
+      "credits": 2,
+      "importance": 94,
+      "summary": "和欧文の書体構造、文字組み、カーニングの基礎を実践的に習得します。",
+      "relatedIds": [
+        "C006",
+        "C031",
+        "C043",
+        "C093"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C034",
+      "title": "デッサン基礎",
+      "requirement": "必修",
+      "year": 1,
+      "field": "グラフィック",
+      "type": "演習",
+      "term": "通年",
+      "credits": 4,
+      "importance": 92,
+      "summary": "観察力と描画力を通じて、光・質感・プロポーションを捉える力を養います。",
+      "relatedIds": [
+        "C005",
+        "C031",
+        "C039",
+        "C066"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C035",
+      "title": "レイアウト入門",
+      "requirement": "推奨",
+      "year": 1,
+      "field": "グラフィック",
+      "type": "演習",
+      "term": "後期",
+      "credits": 2,
+      "importance": 82,
+      "summary": "グリッドシステムと視線誘導を用いて明快な紙面設計を学びます。",
+      "relatedIds": [
+        "C039",
+        "C043",
+        "C062"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C036",
+      "title": "印刷と紙の知識",
+      "requirement": "人間文化基礎科目",
+      "year": 1,
+      "field": "グラフィック",
+      "type": "講義",
+      "term": "後期",
+      "credits": 2,
+      "importance": 62,
+      "summary": "オフセット印刷やリソグラフ、各種用紙の特性と表現効果を学びます。",
+      "relatedIds": [
+        "C001",
+        "C031",
+        "C032"
+      ],
+      "qualifications": [
+        "司書資格"
+      ]
+    },
+    {
+      "id": "C037",
+      "title": "タイポグラフィII",
+      "requirement": "推奨",
+      "year": 2,
+      "field": "グラフィック",
+      "type": "演習",
+      "term": "前期",
+      "credits": 2,
+      "importance": 86,
+      "summary": "書体の歴史的背景を踏まえ、長文組版とエディトリアル展開に取り組みます。",
+      "relatedIds": [
+        "C010",
+        "C038",
+        "C040"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C038",
+      "title": "イラストレーション基礎",
+      "requirement": "推奨",
+      "year": 2,
+      "field": "グラフィック",
+      "type": "演習",
+      "term": "前期",
+      "credits": 2,
+      "importance": 78,
+      "summary": "伝える目的と個性を両立させた視覚伝達イラストレーションを探求します。",
+      "relatedIds": [
+        "C039",
+        "C045",
+        "C091"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C039",
+      "title": "ポスターデザイン演習",
+      "requirement": "必修",
+      "year": 2,
+      "field": "グラフィック",
+      "type": "演習",
+      "term": "後期",
+      "credits": 2,
+      "importance": 91,
+      "summary": "強い視覚的コンセプトと構成力を統合し、大判ポスターを制作します。",
+      "relatedIds": [
+        "C001",
+        "C042",
+        "C044",
+        "C094"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C040",
+      "title": "エディトリアルデザイン",
+      "requirement": "推奨",
+      "year": 2,
+      "field": "グラフィック",
+      "type": "演習",
+      "term": "通年",
+      "credits": 4,
+      "importance": 84,
+      "summary": "編集構成・写真選択・造本までを含めた書籍・雑誌設計を実践します。",
+      "relatedIds": [
+        "C037",
+        "C042",
+        "C096"
+      ],
+      "qualifications": [
+        "司書資格"
+      ]
+    },
+    {
+      "id": "C041",
+      "title": "グラフィックデザイン史",
+      "requirement": "人間文化基礎科目",
+      "year": 2,
+      "field": "グラフィック",
+      "type": "講義",
+      "term": "前期",
+      "credits": 2,
+      "importance": 76,
+      "summary": "バウハウスからスイススタイル、現代まで視覚伝達の系譜を学びます。",
+      "relatedIds": [
+        "C013",
+        "C040",
+        "C042"
+      ],
+      "qualifications": [
+        "学芸員資格"
+      ]
+    },
+    {
+      "id": "C042",
+      "title": "写真表現基礎",
+      "requirement": "推奨",
+      "year": 2,
+      "field": "グラフィック",
+      "type": "演習",
+      "term": "前期",
+      "credits": 2,
+      "importance": 79,
+      "summary": "構図・露出・ライティングの基本を押さえ、視覚的な語彙を広げます。",
+      "relatedIds": [
+        "C040",
+        "C041",
+        "C070"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C043",
+      "title": "シンボル・ロゴ設計",
+      "requirement": "推奨",
+      "year": 2,
+      "field": "グラフィック",
+      "type": "演習",
+      "term": "後期",
+      "credits": 2,
+      "importance": 85,
+      "summary": "抽象化と視認性を追求し、ブランドを象徴するマークを制作します。",
+      "relatedIds": [
+        "C004",
+        "C037",
+        "C042"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C044",
+      "title": "パッケージグラフィック",
+      "requirement": "一般",
+      "year": 2,
+      "field": "グラフィック",
+      "type": "演習",
+      "term": "後期",
+      "credits": 2,
+      "importance": 68,
+      "summary": "立体展開図とグラフィック表現を組み合わせた商品包装を設計します。",
+      "relatedIds": [
+        "C013",
+        "C039",
+        "C041"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C045",
+      "title": "デジタル描画技法",
+      "requirement": "一般",
+      "year": 2,
+      "field": "グラフィック",
+      "type": "演習",
+      "term": "前期",
+      "credits": 2,
+      "importance": 63,
+      "summary": "ベクターおよびラスターツールの表現特性を理解し制作へ応用します。",
+      "relatedIds": [
+        "C040",
+        "C043",
+        "C104"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C046",
+      "title": "ブランディングデザイン演習",
+      "requirement": "必修",
+      "year": 3,
+      "field": "グラフィック",
+      "type": "演習",
+      "term": "前期",
+      "credits": 4,
+      "importance": 93,
+      "summary": "理念策定からVIシステム、展開媒体までを一貫して構築します。",
+      "relatedIds": [
+        "C021",
+        "C051",
+        "C054",
+        "C105"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C047",
+      "title": "タイプフェイス設計",
+      "requirement": "推奨",
+      "year": 3,
+      "field": "グラフィック",
+      "type": "演習",
+      "term": "後期",
+      "credits": 2,
+      "importance": 80,
+      "summary": "グリフ設計とウエイト展開を通じ、オリジナル書体の制作に挑戦します。",
+      "relatedIds": [
+        "C012",
+        "C046",
+        "C048"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C048",
+      "title": "ブックデザイン実践",
+      "requirement": "推奨",
+      "year": 3,
+      "field": "グラフィック",
+      "type": "演習",
+      "term": "前期",
+      "credits": 2,
+      "importance": 77,
+      "summary": "紙の質感・製本方式・読者体験を統合した一冊をデザインします。",
+      "relatedIds": [
+        "C051",
+        "C053",
+        "C075"
+      ],
+      "qualifications": [
+        "司書資格"
+      ]
+    },
+    {
+      "id": "C049",
+      "title": "ピクトグラムとサイン計画",
+      "requirement": "推奨",
+      "year": 3,
+      "field": "グラフィック",
+      "type": "演習",
+      "term": "後期",
+      "credits": 2,
+      "importance": 79,
+      "summary": "公共空間における案内記号と環境グラフィックの設計手法を学びます。",
+      "relatedIds": [
+        "C050",
+        "C051",
+        "C069"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C050",
+      "title": "広告企画とコピー",
+      "requirement": "一般",
+      "year": 3,
+      "field": "グラフィック",
+      "type": "講義",
+      "term": "前期",
+      "credits": 2,
+      "importance": 65,
+      "summary": "言葉とビジュアルの相乗効果を生み出す発想法と伝達戦略を学びます。",
+      "relatedIds": [
+        "C046",
+        "C049",
+        "C101"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C051",
+      "title": "インフォグラフィックス演習",
+      "requirement": "推奨",
+      "year": 3,
+      "field": "グラフィック",
+      "type": "演習",
+      "term": "前期",
+      "credits": 2,
+      "importance": 83,
+      "summary": "統計情報や構造を直感的な図解へと翻訳する視覚表現を磨きます。",
+      "relatedIds": [
+        "C008",
+        "C046",
+        "C048"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C052",
+      "title": "実験タイポグラフィ",
+      "requirement": "一般",
+      "year": 3,
+      "field": "グラフィック",
+      "type": "演習",
+      "term": "後期",
+      "credits": 2,
+      "importance": 70,
+      "summary": "時間軸や空間への拡張を通じて文字の新しい表現可能性を探ります。",
+      "relatedIds": [
+        "C048",
+        "C053",
+        "C110"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C053",
+      "title": "アートディレクション論",
+      "requirement": "推奨",
+      "year": 3,
+      "field": "グラフィック",
+      "type": "講義",
+      "term": "後期",
+      "credits": 2,
+      "importance": 75,
+      "summary": "プロジェクト全体の美意識と方向性を統括する思考法を事例から学びます。",
+      "relatedIds": [
+        "C025",
+        "C050",
+        "C052"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C054",
+      "title": "zine・小出版制作",
+      "requirement": "一般",
+      "year": 3,
+      "field": "グラフィック",
+      "type": "演習",
+      "term": "後期",
+      "credits": 2,
+      "importance": 60,
+      "summary": "個人制作の企画・編集・印刷・頒布を通じて発信の実践力を培います。",
+      "relatedIds": [
+        "C051",
+        "C053",
+        "C068"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C055",
+      "title": "写真と編集の理論",
+      "requirement": "一般",
+      "year": 3,
+      "field": "グラフィック",
+      "type": "講義",
+      "term": "前期",
+      "credits": 2,
+      "importance": 58,
+      "summary": "組写真や図像の並びが意味を生成する編集的視点を考察します。",
+      "relatedIds": [
+        "C051",
+        "C052",
+        "C097"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C056",
+      "title": "グラフィック専門ゼミI",
+      "requirement": "必修",
+      "year": 4,
+      "field": "グラフィック",
+      "type": "演習",
+      "term": "前期",
+      "credits": 4,
+      "importance": 94,
+      "summary": "各自の問題意識を視覚言語へ昇華させる研究制作を集中的に行います。",
+      "relatedIds": [
+        "C017",
+        "C057",
+        "C060",
+        "C116"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C057",
+      "title": "卒業研究・制作（グラフィック）",
+      "requirement": "必修",
+      "year": 4,
+      "field": "グラフィック",
+      "type": "演習",
+      "term": "通年",
+      "credits": 6,
+      "importance": 99,
+      "summary": "4年間の探求を統合したグラフィック作品を制作・展示します。",
+      "relatedIds": [
+        "C021",
+        "C047",
+        "C049",
+        "C117"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C058",
+      "title": "現代タイポグラフィ論",
+      "requirement": "一般",
+      "year": 4,
+      "field": "グラフィック",
+      "type": "講義",
+      "term": "前期",
+      "credits": 2,
+      "importance": 59,
+      "summary": "デジタル環境における可変フォントや多言語組版の動向を読み解きます。",
+      "relatedIds": [
+        "C022",
+        "C049",
+        "C057"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C059",
+      "title": "印刷メディア産業論",
+      "requirement": "一般",
+      "year": 4,
+      "field": "グラフィック",
+      "type": "講義",
+      "term": "後期",
+      "credits": 2,
+      "importance": 50,
+      "summary": "出版・印刷・デジタル流通の現在地と持続可能な制作環境を学びます。",
+      "relatedIds": [
+        "C051",
+        "C060",
+        "C115"
+      ],
+      "qualifications": [
+        "司書資格"
+      ]
+    },
+    {
+      "id": "C060",
+      "title": "ポートフォリオ編成演習",
+      "requirement": "推奨",
+      "year": 4,
+      "field": "グラフィック",
+      "type": "演習",
+      "term": "前期",
+      "credits": 2,
+      "importance": 81,
+      "summary": "自身の表現領域と制作プロセスを的確に伝える作品集を構築します。",
+      "relatedIds": [
+        "C046",
+        "C057",
+        "C107"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C061",
+      "title": "映像基礎演習",
+      "requirement": "必修",
+      "year": 1,
+      "field": "映像",
+      "type": "演習",
+      "term": "前期",
+      "credits": 2,
+      "importance": 95,
+      "summary": "撮影・編集・音の基礎手順を学び、短編映像作品を制作します。",
+      "relatedIds": [
+        "C033",
+        "C036",
+        "C064",
+        "C067"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C062",
+      "title": "映像史概論",
+      "requirement": "人間文化基礎科目",
+      "year": 1,
+      "field": "映像",
+      "type": "講義",
+      "term": "前期",
+      "credits": 2,
+      "importance": 89,
+      "summary": "無声映画から実験映像、現代の配信メディアまでの歴史を概観します。",
+      "relatedIds": [
+        "C001",
+        "C061",
+        "C066",
+        "C096"
+      ],
+      "qualifications": [
+        "学芸員資格"
+      ]
+    },
+    {
+      "id": "C063",
+      "title": "モーショングラフィックス入門",
+      "requirement": "必修",
+      "year": 1,
+      "field": "映像",
+      "type": "演習",
+      "term": "後期",
+      "credits": 2,
+      "importance": 93,
+      "summary": "時間軸上のイージング・タイポグラフィ・図形の動きを習得します。",
+      "relatedIds": [
+        "C001",
+        "C006",
+        "C067",
+        "C069"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C064",
+      "title": "カメラワークと光",
+      "requirement": "推奨",
+      "year": 1,
+      "field": "映像",
+      "type": "演習",
+      "term": "後期",
+      "credits": 2,
+      "importance": 82,
+      "summary": "レンズ特性・露出・照明の基本操作を実習を通じて体得します。",
+      "relatedIds": [
+        "C032",
+        "C061",
+        "C063"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C065",
+      "title": "サウンドデザイン基礎",
+      "requirement": "推奨",
+      "year": 1,
+      "field": "映像",
+      "type": "演習",
+      "term": "後期",
+      "credits": 2,
+      "importance": 79,
+      "summary": "収録・整音・効果音・BGMの設計から映像を支える音を学びます。",
+      "relatedIds": [
+        "C005",
+        "C063",
+        "C069"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C066",
+      "title": "ストーリーボーディング",
+      "requirement": "一般",
+      "year": 1,
+      "field": "映像",
+      "type": "演習",
+      "term": "前期",
+      "credits": 2,
+      "importance": 66,
+      "summary": "カット割りと時間の流れを絵コンテで設計し、構成力を養います。",
+      "relatedIds": [
+        "C003",
+        "C064",
+        "C070"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C067",
+      "title": "アニメーション基礎",
+      "requirement": "推奨",
+      "year": 2,
+      "field": "映像",
+      "type": "演習",
+      "term": "前期",
+      "credits": 2,
+      "importance": 84,
+      "summary": "動きの原則とタイミングを学び、手描き・コマ撮りの短編を制作します。",
+      "relatedIds": [
+        "C010",
+        "C069",
+        "C074"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C068",
+      "title": "ノンリニア編集演習",
+      "requirement": "推奨",
+      "year": 2,
+      "field": "映像",
+      "type": "演習",
+      "term": "前期",
+      "credits": 2,
+      "importance": 77,
+      "summary": "カットのリズムや視線つなぎを意識した高度な編集技法を習得します。",
+      "relatedIds": [
+        "C013",
+        "C071",
+        "C072"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C069",
+      "title": "モーショングラフィックス応用",
+      "requirement": "必修",
+      "year": 2,
+      "field": "映像",
+      "type": "演習",
+      "term": "通年",
+      "credits": 4,
+      "importance": 92,
+      "summary": "音楽・情報・空間と連動する複雑なモーション表現を実践します。",
+      "relatedIds": [
+        "C001",
+        "C032",
+        "C071",
+        "C075"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C070",
+      "title": "3DCG基礎演習",
+      "requirement": "推奨",
+      "year": 2,
+      "field": "映像",
+      "type": "演習",
+      "term": "前期",
+      "credits": 2,
+      "importance": 85,
+      "summary": "モデリング・マテリアル・ライティングの基本工程を習得します。",
+      "relatedIds": [
+        "C073",
+        "C074",
+        "C096"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C071",
+      "title": "ドキュメンタリー制作",
+      "requirement": "推奨",
+      "year": 2,
+      "field": "映像",
+      "type": "演習",
+      "term": "後期",
+      "credits": 2,
+      "importance": 81,
+      "summary": "取材・撮影・構成を通じて現実の事象を映像で記録し表現します。",
+      "relatedIds": [
+        "C040",
+        "C073",
+        "C075"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C072",
+      "title": "映像美学と編集理論",
+      "requirement": "推奨",
+      "year": 2,
+      "field": "映像",
+      "type": "講義",
+      "term": "前期",
+      "credits": 2,
+      "importance": 75,
+      "summary": "モンタージュや時間表現の理論を通じて映像の読み解きを深めます。",
+      "relatedIds": [
+        "C034",
+        "C067",
+        "C070"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C073",
+      "title": "音響技術概論",
+      "requirement": "一般",
+      "year": 2,
+      "field": "映像",
+      "type": "講義",
+      "term": "後期",
+      "credits": 2,
+      "importance": 57,
+      "summary": "音波の性質、マイクの指向性、デジタル音響処理の基礎を学びます。",
+      "relatedIds": [
+        "C042",
+        "C074",
+        "C075"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C074",
+      "title": "コンポジット合成技法",
+      "requirement": "推奨",
+      "year": 2,
+      "field": "映像",
+      "type": "演習",
+      "term": "後期",
+      "credits": 2,
+      "importance": 80,
+      "summary": "キーイングやトラッキングを用いた実写とCGの合成表現を学びます。",
+      "relatedIds": [
+        "C012",
+        "C071",
+        "C075"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C075",
+      "title": "シナリオライティング基礎",
+      "requirement": "一般",
+      "year": 2,
+      "field": "映像",
+      "type": "講義",
+      "term": "前期",
+      "credits": 2,
+      "importance": 64,
+      "summary": "構成・人物造形・台詞設計を通じて物語を立ち上げる技法を学びます。",
+      "relatedIds": [
+        "C068",
+        "C072",
+        "C098"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C076",
+      "title": "3DCGアニメーション演習",
+      "requirement": "必修",
+      "year": 3,
+      "field": "映像",
+      "type": "演習",
+      "term": "前期",
+      "credits": 4,
+      "importance": 91,
+      "summary": "リギング・物理シミュレーション・レンダリングを駆使した映像を制作します。",
+      "relatedIds": [
+        "C039",
+        "C080",
+        "C082",
+        "C101"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C077",
+      "title": "プロジェクションマッピング",
+      "requirement": "推奨",
+      "year": 3,
+      "field": "映像",
+      "type": "演習",
+      "term": "後期",
+      "credits": 2,
+      "importance": 83,
+      "summary": "建築や立体物へ映像を投影する空間的な視覚演出を実践します。",
+      "relatedIds": [
+        "C016",
+        "C079",
+        "C084"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C078",
+      "title": "実験映像ワークショップ",
+      "requirement": "推奨",
+      "year": 3,
+      "field": "映像",
+      "type": "演習",
+      "term": "前期",
+      "credits": 2,
+      "importance": 76,
+      "summary": "既存の物語形式にとらわれない抽象・構造映像の可能性を探ります。",
+      "relatedIds": [
+        "C040",
+        "C079",
+        "C082"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C079",
+      "title": "カラーグレーディング演習",
+      "requirement": "一般",
+      "year": 3,
+      "field": "映像",
+      "type": "演習",
+      "term": "後期",
+      "credits": 2,
+      "importance": 68,
+      "summary": "色空間とLUTの理論を学び、作品のトーンと空気感を設計します。",
+      "relatedIds": [
+        "C016",
+        "C081",
+        "C085"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C080",
+      "title": "ライブビジュアル演出",
+      "requirement": "推奨",
+      "year": 3,
+      "field": "映像",
+      "type": "演習",
+      "term": "後期",
+      "credits": 2,
+      "importance": 79,
+      "summary": "音楽やパフォーマンスに即応するリアルタイム映像表現を学びます。",
+      "relatedIds": [
+        "C050",
+        "C081",
+        "C082"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C081",
+      "title": "映画演出研究",
+      "requirement": "一般",
+      "year": 3,
+      "field": "映像",
+      "type": "講義",
+      "term": "前期",
+      "credits": 2,
+      "importance": 62,
+      "summary": "名作のショット分析から空間配置・演技演出・間の設計を考察します。",
+      "relatedIds": [
+        "C044",
+        "C078",
+        "C082"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C082",
+      "title": "バーチャルプロダクション入門",
+      "requirement": "推奨",
+      "year": 3,
+      "field": "映像",
+      "type": "演習",
+      "term": "後期",
+      "credits": 2,
+      "importance": 74,
+      "summary": "LED背景やカメラトラッキングを用いた次世代の撮影手法を体験します。",
+      "relatedIds": [
+        "C077",
+        "C078",
+        "C111"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C083",
+      "title": "映像企画とプロデュース",
+      "requirement": "一般",
+      "year": 3,
+      "field": "映像",
+      "type": "講義",
+      "term": "後期",
+      "credits": 2,
+      "importance": 60,
+      "summary": "予算・スケジュール・権利処理など制作を成立させる実務を学びます。",
+      "relatedIds": [
+        "C050",
+        "C077",
+        "C080"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C084",
+      "title": "ストップモーション制作",
+      "requirement": "一般",
+      "year": 3,
+      "field": "映像",
+      "type": "演習",
+      "term": "前期",
+      "credits": 2,
+      "importance": 69,
+      "summary": "立体素材を1コマずつ撮影し、物質感のあるアニメーションを構築します。",
+      "relatedIds": [
+        "C020",
+        "C077",
+        "C082"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C085",
+      "title": "メディアアート映像論",
+      "requirement": "推奨",
+      "year": 3,
+      "field": "映像",
+      "type": "講義",
+      "term": "前期",
+      "credits": 2,
+      "importance": 73,
+      "summary": "ビデオアートからインタラクティブ映像まで現代美術との交差を学びます。",
+      "relatedIds": [
+        "C076",
+        "C082",
+        "C101"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C086",
+      "title": "映像専門ゼミI",
+      "requirement": "必修",
+      "year": 4,
+      "field": "映像",
+      "type": "演習",
+      "term": "前期",
+      "credits": 4,
+      "importance": 94,
+      "summary": "卒業制作に向けた脚本・技術検証・試写レビューを重ねます。",
+      "relatedIds": [
+        "C049",
+        "C054",
+        "C088",
+        "C090"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C087",
+      "title": "卒業研究・制作（映像）",
+      "requirement": "必修",
+      "year": 4,
+      "field": "映像",
+      "type": "演習",
+      "term": "通年",
+      "credits": 6,
+      "importance": 99,
+      "summary": "独自の世界観と技術力を統合した映像作品を完成・上映します。",
+      "relatedIds": [
+        "C016",
+        "C086",
+        "C089",
+        "C116"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C088",
+      "title": "現代アニメーション研究",
+      "requirement": "一般",
+      "year": 4,
+      "field": "映像",
+      "type": "講義",
+      "term": "前期",
+      "credits": 2,
+      "importance": 58,
+      "summary": "国内外のインディペンデントアニメーションの表現動向を分析します。",
+      "relatedIds": [
+        "C087",
+        "C090",
+        "C107"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C089",
+      "title": "音響空間インスタレーション",
+      "requirement": "推奨",
+      "year": 4,
+      "field": "映像",
+      "type": "演習",
+      "term": "前期",
+      "credits": 2,
+      "importance": 75,
+      "summary": "マルチチャンネル音響と映像を融合させた展示作品を制作します。",
+      "relatedIds": [
+        "C023",
+        "C078",
+        "C087"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C090",
+      "title": "映像アーカイブ論",
+      "requirement": "一般",
+      "year": 4,
+      "field": "映像",
+      "type": "講義",
+      "term": "後期",
+      "credits": 2,
+      "importance": 51,
+      "summary": "フィルム・デジタル映像の保存、修復、利活用の課題を学びます。",
+      "relatedIds": [
+        "C078",
+        "C087",
+        "C117"
+      ],
+      "qualifications": [
+        "学芸員資格",
+        "司書資格"
+      ]
+    },
+    {
+      "id": "C091",
+      "title": "基礎立体構成",
+      "requirement": "必修",
+      "year": 1,
+      "field": "造形",
+      "type": "演習",
+      "term": "前期",
+      "credits": 2,
+      "importance": 95,
+      "summary": "紙・木・粘土など多様な素材を通じて空間と形態の関係を体得します。",
+      "relatedIds": [
+        "C092",
+        "C097",
+        "C123",
+        "C124"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C092",
+      "title": "素材と加工基礎",
+      "requirement": "必修",
+      "year": 1,
+      "field": "造形",
+      "type": "演習",
+      "term": "後期",
+      "credits": 2,
+      "importance": 91,
+      "summary": "木材・金属・樹脂の基本的な加工技術と安全管理を実習で習得します。",
+      "relatedIds": [
+        "C066",
+        "C094",
+        "C099",
+        "C121"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C093",
+      "title": "造形原理講義",
+      "requirement": "必修",
+      "year": 1,
+      "field": "造形",
+      "type": "講義",
+      "term": "前期",
+      "credits": 2,
+      "importance": 88,
+      "summary": "構造・均衡・比例・質感といった立体造形に共通する基礎原理を学びます。",
+      "relatedIds": [
+        "C031",
+        "C091",
+        "C094",
+        "C124"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C094",
+      "title": "ドローイングとスケッチ",
+      "requirement": "推奨",
+      "year": 1,
+      "field": "造形",
+      "type": "演習",
+      "term": "前期",
+      "credits": 2,
+      "importance": 83,
+      "summary": "発想を素早く立体イメージへ展開するためのアイデアスケッチ力を養います。",
+      "relatedIds": [
+        "C032",
+        "C093",
+        "C095"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C095",
+      "title": "製図・CAD入門",
+      "requirement": "推奨",
+      "year": 1,
+      "field": "造形",
+      "type": "演習",
+      "term": "後期",
+      "credits": 2,
+      "importance": 84,
+      "summary": "三面図の読図と3D CADによる精密な寸法設計の基礎を学びます。",
+      "relatedIds": [
+        "C032",
+        "C094",
+        "C099"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C096",
+      "title": "工芸と素材の文化史",
+      "requirement": "人間文化基礎科目",
+      "year": 1,
+      "field": "造形",
+      "type": "講義",
+      "term": "後期",
+      "credits": 2,
+      "importance": 60,
+      "summary": "地域や時代によって育まれた素材利用と手仕事の歴史を学びます。",
+      "relatedIds": [
+        "C033",
+        "C093",
+        "C097"
+      ],
+      "qualifications": [
+        "学芸員資格"
+      ]
+    },
+    {
+      "id": "C097",
+      "title": "プロダクトデザイン基礎",
+      "requirement": "必修",
+      "year": 2,
+      "field": "造形",
+      "type": "演習",
+      "term": "前期",
+      "credits": 4,
+      "importance": 92,
+      "summary": "用途と人間工学を踏まえた日用品の企画・試作・検証を行います。",
+      "relatedIds": [
+        "C037",
+        "C066",
+        "C099",
+        "C101"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C098",
+      "title": "デジタルファブリケーション",
+      "requirement": "推奨",
+      "year": 2,
+      "field": "造形",
+      "type": "演習",
+      "term": "前期",
+      "credits": 2,
+      "importance": 86,
+      "summary": "3Dプリンタやレーザーカッターを活用しデータから実物を造形します。",
+      "relatedIds": [
+        "C101",
+        "C103",
+        "C121"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C099",
+      "title": "空間デザイン入門",
+      "requirement": "推奨",
+      "year": 2,
+      "field": "造形",
+      "type": "演習",
+      "term": "後期",
+      "credits": 2,
+      "importance": 82,
+      "summary": "縮尺模型と図面を用いて展示空間や店舗構成の基礎を設計します。",
+      "relatedIds": [
+        "C100",
+        "C103",
+        "C129"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C100",
+      "title": "人間工学概論",
+      "requirement": "推奨",
+      "year": 2,
+      "field": "造形",
+      "type": "講義",
+      "term": "前期",
+      "credits": 2,
+      "importance": 79,
+      "summary": "人体寸法・動作範囲・負担軽減の観点から使いやすい形態を学びます。",
+      "relatedIds": [
+        "C068",
+        "C101",
+        "C105"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C101",
+      "title": "陶・ガラス造形基礎",
+      "requirement": "一般",
+      "year": 2,
+      "field": "造形",
+      "type": "演習",
+      "term": "後期",
+      "credits": 2,
+      "importance": 65,
+      "summary": "熱と可塑性を伴う素材の振る舞いを体験し造形語彙を広げます。",
+      "relatedIds": [
+        "C039",
+        "C098",
+        "C100"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C102",
+      "title": "テクスチャとサーフェス",
+      "requirement": "推奨",
+      "year": 2,
+      "field": "造形",
+      "type": "演習",
+      "term": "前期",
+      "credits": 2,
+      "importance": 76,
+      "summary": "塗装・研磨・表面処理が物の印象や触覚に与える影響を実験します。",
+      "relatedIds": [
+        "C104",
+        "C105",
+        "C133"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C103",
+      "title": "照明・光学デザイン基礎",
+      "requirement": "推奨",
+      "year": 2,
+      "field": "造形",
+      "type": "演習",
+      "term": "後期",
+      "credits": 2,
+      "importance": 78,
+      "summary": "光と影の制御を通じて空間や立体物の見え方をデザインします。",
+      "relatedIds": [
+        "C034",
+        "C098",
+        "C102"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C104",
+      "title": "モデルメイキング技法",
+      "requirement": "一般",
+      "year": 2,
+      "field": "造形",
+      "type": "演習",
+      "term": "前期",
+      "credits": 2,
+      "importance": 70,
+      "summary": "発泡材や樹脂を用いた精度の高いプレゼンテーション模型制作を学びます。",
+      "relatedIds": [
+        "C044",
+        "C099",
+        "C101"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C105",
+      "title": "建築・環境デザイン史",
+      "requirement": "人間文化基礎科目",
+      "year": 2,
+      "field": "造形",
+      "type": "講義",
+      "term": "後期",
+      "credits": 2,
+      "importance": 63,
+      "summary": "近代建築から現代の空間表現まで思想と構造の展開を学びます。",
+      "relatedIds": [
+        "C097",
+        "C103",
+        "C125"
+      ],
+      "qualifications": [
+        "学芸員資格"
+      ]
+    },
+    {
+      "id": "C106",
+      "title": "プロダクトデザイン応用",
+      "requirement": "必修",
+      "year": 3,
+      "field": "造形",
+      "type": "演習",
+      "term": "前期",
+      "credits": 4,
+      "importance": 93,
+      "summary": "構造・量産性・持続可能性を考慮した実用的製品を統合的に設計します。",
+      "relatedIds": [
+        "C037",
+        "C083",
+        "C109",
+        "C111"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C107",
+      "title": "インスタレーション演習",
+      "requirement": "推奨",
+      "year": 3,
+      "field": "造形",
+      "type": "演習",
+      "term": "後期",
+      "credits": 2,
+      "importance": 81,
+      "summary": "空間全体を一つの作品として構成し、体験型の展示を制作します。",
+      "relatedIds": [
+        "C039",
+        "C108",
+        "C109"
+      ],
+      "qualifications": [
+        "学芸員資格"
+      ]
+    },
+    {
+      "id": "C108",
+      "title": "展示空間・セノグラフィ",
+      "requirement": "推奨",
+      "year": 3,
+      "field": "造形",
+      "type": "演習",
+      "term": "前期",
+      "credits": 2,
+      "importance": 79,
+      "summary": "展覧会や舞台の動線・什器・ライティングを総合的に演出します。",
+      "relatedIds": [
+        "C068",
+        "C106",
+        "C109"
+      ],
+      "qualifications": [
+        "学芸員資格"
+      ]
+    },
+    {
+      "id": "C109",
+      "title": "テキスタイル造形",
+      "requirement": "一般",
+      "year": 3,
+      "field": "造形",
+      "type": "演習",
+      "term": "前期",
+      "credits": 2,
+      "importance": 64,
+      "summary": "繊維素材の織り・染め・立体化を通じた柔らかな空間表現を試みます。",
+      "relatedIds": [
+        "C047",
+        "C112",
+        "C115"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C110",
+      "title": "キネティック造形演習",
+      "requirement": "推奨",
+      "year": 3,
+      "field": "造形",
+      "type": "演習",
+      "term": "後期",
+      "credits": 2,
+      "importance": 77,
+      "summary": "機構やモーターを組み込み、動きを伴う立体作品を設計・製作します。",
+      "relatedIds": [
+        "C045",
+        "C107",
+        "C108"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C111",
+      "title": "マテリアルリサーチ",
+      "requirement": "推奨",
+      "year": 3,
+      "field": "造形",
+      "type": "講義",
+      "term": "前期",
+      "credits": 2,
+      "importance": 74,
+      "summary": "再生素材やバイオマテリアルなど次世代素材の特性と応用を調査します。",
+      "relatedIds": [
+        "C038",
+        "C106",
+        "C110"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C112",
+      "title": "家具設計演習",
+      "requirement": "一般",
+      "year": 3,
+      "field": "造形",
+      "type": "演習",
+      "term": "後期",
+      "credits": 2,
+      "importance": 69,
+      "summary": "接合構造と座り心地を検証しながら実寸の家具プロトタイプを制作します。",
+      "relatedIds": [
+        "C110",
+        "C111",
+        "C132"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C113",
+      "title": "パブリックアート研究",
+      "requirement": "一般",
+      "year": 3,
+      "field": "造形",
+      "type": "講義",
+      "term": "後期",
+      "credits": 2,
+      "importance": 57,
+      "summary": "都市や地域社会における造形作品と人の関わりを事例から考察します。",
+      "relatedIds": [
+        "C039",
+        "C107",
+        "C112"
+      ],
+      "qualifications": [
+        "学芸員資格"
+      ]
+    },
+    {
+      "id": "C114",
+      "title": "サウンドオブジェ制作",
+      "requirement": "一般",
+      "year": 3,
+      "field": "造形",
+      "type": "演習",
+      "term": "後期",
+      "credits": 2,
+      "importance": 62,
+      "summary": "物理的な共鳴や打撃を通じて音を生み出す立体作品を制作します。",
+      "relatedIds": [
+        "C045",
+        "C107",
+        "C111"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C115",
+      "title": "デザイン構造力学",
+      "requirement": "一般",
+      "year": 3,
+      "field": "造形",
+      "type": "講義",
+      "term": "前期",
+      "credits": 2,
+      "importance": 59,
+      "summary": "荷重・応力・剛性など安全な立体設計を支える基礎力学を学びます。",
+      "relatedIds": [
+        "C110",
+        "C112",
+        "C134"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C116",
+      "title": "造形専門ゼミI",
+      "requirement": "必修",
+      "year": 4,
+      "field": "造形",
+      "type": "演習",
+      "term": "前期",
+      "credits": 4,
+      "importance": 94,
+      "summary": "素材研究と試作を重ね、卒業制作の核となる造形表現を確立します。",
+      "relatedIds": [
+        "C050",
+        "C051",
+        "C106",
+        "C107"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C117",
+      "title": "卒業研究・制作（造形）",
+      "requirement": "必修",
+      "year": 4,
+      "field": "造形",
+      "type": "演習",
+      "term": "通年",
+      "credits": 6,
+      "importance": 99,
+      "summary": "空間・物質・身体性を統合した造形作品を研究・制作・展示します。",
+      "relatedIds": [
+        "C088",
+        "C116",
+        "C119",
+        "C141"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C118",
+      "title": "サーキュラーデザイン論",
+      "requirement": "推奨",
+      "year": 4,
+      "field": "造形",
+      "type": "講義",
+      "term": "前期",
+      "credits": 2,
+      "importance": 76,
+      "summary": "循環型社会における解体・再利用・長寿命化の設計指針を学びます。",
+      "relatedIds": [
+        "C086",
+        "C106",
+        "C107"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C119",
+      "title": "モビリティ造形研究",
+      "requirement": "一般",
+      "year": 4,
+      "field": "造形",
+      "type": "講義",
+      "term": "後期",
+      "credits": 2,
+      "importance": 54,
+      "summary": "移動体における空力・人間中心設計・未来の都市交通像を考察します。",
+      "relatedIds": [
+        "C108",
+        "C120",
+        "C143"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C120",
+      "title": "展示施工・運営実践",
+      "requirement": "一般",
+      "year": 4,
+      "field": "造形",
+      "type": "演習",
+      "term": "後期",
+      "credits": 2,
+      "importance": 61,
+      "summary": "設営計画・安全対策・広報までを含めた展覧会運営を実践します。",
+      "relatedIds": [
+        "C083",
+        "C108",
+        "C117"
+      ],
+      "qualifications": [
+        "学芸員資格"
+      ]
+    },
+    {
+      "id": "C121",
+      "title": "デザイン思考入門",
+      "requirement": "必修",
+      "year": 1,
+      "field": "知識",
+      "type": "講義",
+      "term": "前期",
+      "credits": 2,
+      "importance": 95,
+      "summary": "観察・定義・発想・試作・検証の反復によって課題を発見・解決する姿勢を学びます。",
+      "relatedIds": [
+        "C002",
+        "C004",
+        "C127",
+        "C129"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C122",
+      "title": "美学・芸術学概論",
+      "requirement": "人間文化基礎科目",
+      "year": 1,
+      "field": "知識",
+      "type": "講義",
+      "term": "前期",
+      "credits": 2,
+      "importance": 91,
+      "summary": "美の概念や芸術の価値をめぐる哲学的議論を歴史的に概観します。",
+      "relatedIds": [
+        "C002",
+        "C032",
+        "C123",
+        "C129"
+      ],
+      "qualifications": [
+        "学芸員資格"
+      ]
+    },
+    {
+      "id": "C123",
+      "title": "メディアリテラシー",
+      "requirement": "人間文化基礎科目",
+      "year": 1,
+      "field": "知識",
+      "type": "講義",
+      "term": "後期",
+      "credits": 2,
+      "importance": 88,
+      "summary": "情報源の批判的検証とメディア特性の理解を通じて発信力を養います。",
+      "relatedIds": [
+        "C001",
+        "C003",
+        "C126",
+        "C130"
+      ],
+      "qualifications": [
+        "司書資格"
+      ]
+    },
+    {
+      "id": "C124",
+      "title": "現代デザイン史",
+      "requirement": "人間文化基礎科目",
+      "year": 1,
+      "field": "知識",
+      "type": "講義",
+      "term": "後期",
+      "credits": 2,
+      "importance": 92,
+      "summary": "産業革命以降のデザイン運動と社会変化の結びつきを体系的に学びます。",
+      "relatedIds": [
+        "C036",
+        "C096",
+        "C122",
+        "C126"
+      ],
+      "qualifications": [
+        "学芸員資格"
+      ]
+    },
+    {
+      "id": "C125",
+      "title": "アカデミックライティング",
+      "requirement": "推奨",
+      "year": 1,
+      "field": "知識",
+      "type": "演習",
+      "term": "前期",
+      "credits": 2,
+      "importance": 82,
+      "summary": "論理的な文章構成・引用・図表提示を学び、研究レポートの基礎を固めます。",
+      "relatedIds": [
+        "C095",
+        "C121",
+        "C123"
+      ],
+      "qualifications": [
+        "司書資格"
+      ]
+    },
+    {
+      "id": "C126",
+      "title": "日本美術史入門",
+      "requirement": "人間文化基礎科目",
+      "year": 1,
+      "field": "知識",
+      "type": "講義",
+      "term": "後期",
+      "credits": 2,
+      "importance": 63,
+      "summary": "古代から近現代までの日本の造形表現と美意識の変遷をたどります。",
+      "relatedIds": [
+        "C006",
+        "C122",
+        "C124"
+      ],
+      "qualifications": [
+        "学芸員資格"
+      ]
+    },
+    {
+      "id": "C127",
+      "title": "認知心理学概論",
+      "requirement": "人間文化基礎科目",
+      "year": 2,
+      "field": "知識",
+      "type": "講義",
+      "term": "前期",
+      "credits": 2,
+      "importance": 84,
+      "summary": "知覚・記憶・注意・意思決定の仕組みを学び、表現設計へ応用します。",
+      "relatedIds": [
+        "C035",
+        "C128",
+        "C133"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C128",
+      "title": "記号論入門",
+      "requirement": "推奨",
+      "year": 2,
+      "field": "知識",
+      "type": "講義",
+      "term": "前期",
+      "credits": 2,
+      "importance": 81,
+      "summary": "言葉・図像・身振りが意味を伝える構造を記号論の枠組みで分析します。",
+      "relatedIds": [
+        "C045",
+        "C129",
+        "C134"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C129",
+      "title": "社会調査・リサーチ手法",
+      "requirement": "必修",
+      "year": 2,
+      "field": "知識",
+      "type": "演習",
+      "term": "前期",
+      "credits": 2,
+      "importance": 90,
+      "summary": "インタビュー・観察・アンケートによる定性／定量調査の実践力を養います。",
+      "relatedIds": [
+        "C014",
+        "C035",
+        "C130",
+        "C134"
+      ],
+      "qualifications": [
+        "司書資格"
+      ]
+    },
+    {
+      "id": "C130",
+      "title": "著作権とデザイン法規",
+      "requirement": "推奨",
+      "year": 2,
+      "field": "知識",
+      "type": "講義",
+      "term": "後期",
+      "credits": 2,
+      "importance": 83,
+      "summary": "著作権・意匠権・肖像権など創作活動に必要な法知識を習得します。",
+      "relatedIds": [
+        "C044",
+        "C129",
+        "C133"
+      ],
+      "qualifications": [
+        "学芸員資格",
+        "司書資格"
+      ]
+    },
+    {
+      "id": "C131",
+      "title": "西洋美術史概説",
+      "requirement": "人間文化基礎科目",
+      "year": 2,
+      "field": "知識",
+      "type": "講義",
+      "term": "前期",
+      "credits": 2,
+      "importance": 65,
+      "summary": "ルネサンスから現代美術に至る視覚表現の展開を読み解きます。",
+      "relatedIds": [
+        "C096",
+        "C127",
+        "C132"
+      ],
+      "qualifications": [
+        "学芸員資格"
+      ]
+    },
+    {
+      "id": "C132",
+      "title": "色彩心理学",
+      "requirement": "一般",
+      "year": 2,
+      "field": "知識",
+      "type": "講義",
+      "term": "後期",
+      "credits": 2,
+      "importance": 67,
+      "summary": "色が感情・判断・行動に及ぼす影響を実験研究から理解します。",
+      "relatedIds": [
+        "C097",
+        "C127",
+        "C133"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C133",
+      "title": "プレゼンテーション演習",
+      "requirement": "推奨",
+      "year": 2,
+      "field": "知識",
+      "type": "演習",
+      "term": "後期",
+      "credits": 2,
+      "importance": 80,
+      "summary": "制作意図を明快に構造化し、視覚資料と語りで伝える力を磨きます。",
+      "relatedIds": [
+        "C010",
+        "C131",
+        "C132"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C134",
+      "title": "文化人類学とデザイン",
+      "requirement": "人間文化基礎科目",
+      "year": 2,
+      "field": "知識",
+      "type": "講義",
+      "term": "後期",
+      "credits": 2,
+      "importance": 76,
+      "summary": "フィールドワークの視点から異文化や日常慣行を捉え直す手法を学びます。",
+      "relatedIds": [
+        "C006",
+        "C128",
+        "C135"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C135",
+      "title": "統計データ分析基礎",
+      "requirement": "一般",
+      "year": 2,
+      "field": "知識",
+      "type": "講義",
+      "term": "前期",
+      "credits": 2,
+      "importance": 64,
+      "summary": "記述統計・相関・検定の基礎を学び、調査データを客観的に読み解きます。",
+      "relatedIds": [
+        "C035",
+        "C128",
+        "C131"
+      ],
+      "qualifications": [
+        "司書資格"
+      ]
+    },
+    {
+      "id": "C136",
+      "title": "デザイン倫理と社会",
+      "requirement": "必修",
+      "year": 3,
+      "field": "知識",
+      "type": "講義",
+      "term": "前期",
+      "credits": 2,
+      "importance": 92,
+      "summary": "技術や造形が社会・環境・人権に与える影響と設計者の責任を議論します。",
+      "relatedIds": [
+        "C101",
+        "C108",
+        "C137",
+        "C139"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C137",
+      "title": "批判的デザイン思考",
+      "requirement": "推奨",
+      "year": 3,
+      "field": "知識",
+      "type": "講義",
+      "term": "前期",
+      "credits": 2,
+      "importance": 80,
+      "summary": "解決志向を超えて社会への問いを提示するスペキュラティブな実践を学びます。",
+      "relatedIds": [
+        "C013",
+        "C136",
+        "C138"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C138",
+      "title": "キュレーション論",
+      "requirement": "推奨",
+      "year": 3,
+      "field": "知識",
+      "type": "講義",
+      "term": "後期",
+      "credits": 2,
+      "importance": 75,
+      "summary": "作品と鑑賞者を結び、文脈を編み直す展覧会企画の思想を学びます。",
+      "relatedIds": [
+        "C045",
+        "C136",
+        "C141"
+      ],
+      "qualifications": [
+        "学芸員資格"
+      ]
+    },
+    {
+      "id": "C139",
+      "title": "ブランド戦略とマーケティング",
+      "requirement": "推奨",
+      "year": 3,
+      "field": "知識",
+      "type": "講義",
+      "term": "前期",
+      "credits": 2,
+      "importance": 78,
+      "summary": "市場理解と価値提案を通じてデザインを社会へ届ける仕組みを学びます。",
+      "relatedIds": [
+        "C101",
+        "C137",
+        "C141"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C140",
+      "title": "科学技術史",
+      "requirement": "一般",
+      "year": 3,
+      "field": "知識",
+      "type": "講義",
+      "term": "後期",
+      "credits": 2,
+      "importance": 62,
+      "summary": "印刷・写真・計算機などの技術革新が文化と表現をどう変えたか考察します。",
+      "relatedIds": [
+        "C102",
+        "C136",
+        "C138"
+      ],
+      "qualifications": [
+        "学芸員資格"
+      ]
+    },
+    {
+      "id": "C141",
+      "title": "プロジェクトマネジメント演習",
+      "requirement": "推奨",
+      "year": 3,
+      "field": "知識",
+      "type": "演習",
+      "term": "後期",
+      "credits": 2,
+      "importance": 79,
+      "summary": "進行管理・合意形成・リスク対応を協働制作の場で実践します。",
+      "relatedIds": [
+        "C111",
+        "C137",
+        "C138"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C142",
+      "title": "都市論・コミュニティデザイン",
+      "requirement": "一般",
+      "year": 3,
+      "field": "知識",
+      "type": "講義",
+      "term": "前期",
+      "credits": 2,
+      "importance": 68,
+      "summary": "公共空間と市民参加のあり方を各地の事例から読み解きます。",
+      "relatedIds": [
+        "C010",
+        "C137",
+        "C141"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C143",
+      "title": "研究計画・論文演習",
+      "requirement": "必修",
+      "year": 3,
+      "field": "知識",
+      "type": "演習",
+      "term": "後期",
+      "credits": 2,
+      "importance": 89,
+      "summary": "先行研究の調査から問いの定式化、論文執筆の計画作成までを行います。",
+      "relatedIds": [
+        "C021",
+        "C049",
+        "C138",
+        "C144"
+      ],
+      "qualifications": [
+        "司書資格"
+      ]
+    },
+    {
+      "id": "C144",
+      "title": "環境思想とサステナビリティ",
+      "requirement": "人間文化基礎科目",
+      "year": 3,
+      "field": "知識",
+      "type": "講義",
+      "term": "後期",
+      "credits": 2,
+      "importance": 66,
+      "summary": "生態系と人間活動の関係を見直し、持続可能な価値観を探ります。",
+      "relatedIds": [
+        "C097",
+        "C138",
+        "C142"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C145",
+      "title": "メディア哲学",
+      "requirement": "一般",
+      "year": 3,
+      "field": "知識",
+      "type": "講義",
+      "term": "前期",
+      "credits": 2,
+      "importance": 61,
+      "summary": "複製・シミュレーション・情報空間の概念を現代思想から考察します。",
+      "relatedIds": [
+        "C054",
+        "C136",
+        "C142"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C146",
+      "title": "デザイン研究ゼミI",
+      "requirement": "必修",
+      "year": 4,
+      "field": "知識",
+      "type": "演習",
+      "term": "前期",
+      "credits": 4,
+      "importance": 94,
+      "summary": "文献講読と議論を重ね、卒業論文の理論的枠組みを精緻化します。",
+      "relatedIds": [
+        "C109",
+        "C111",
+        "C141",
+        "C143"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C147",
+      "title": "卒業論文・研究（知識）",
+      "requirement": "必修",
+      "year": 4,
+      "field": "知識",
+      "type": "演習",
+      "term": "通年",
+      "credits": 6,
+      "importance": 99,
+      "summary": "4年間の学術的探究をまとめ、独自性ある論文として執筆・口頭試問します。",
+      "relatedIds": [
+        "C029",
+        "C055",
+        "C137",
+        "C150"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C148",
+      "title": "デザインマネジメント論",
+      "requirement": "推奨",
+      "year": 4,
+      "field": "知識",
+      "type": "講義",
+      "term": "前期",
+      "credits": 2,
+      "importance": 77,
+      "summary": "組織や経営の中でデザインの力を活かす戦略と体制づくりを学びます。",
+      "relatedIds": [
+        "C120",
+        "C136",
+        "C146"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C149",
+      "title": "未来予測とシナリオプランニング",
+      "requirement": "一般",
+      "year": 4,
+      "field": "知識",
+      "type": "演習",
+      "term": "前期",
+      "credits": 2,
+      "importance": 69,
+      "summary": "社会変化の兆候を整理し、複数の未来像を描いて企画へ活かします。",
+      "relatedIds": [
+        "C047",
+        "C137",
+        "C148"
+      ],
+      "qualifications": []
+    },
+    {
+      "id": "C150",
+      "title": "批評とアーカイブ実践",
+      "requirement": "一般",
+      "year": 4,
+      "field": "知識",
+      "type": "講義",
+      "term": "後期",
+      "credits": 2,
+      "importance": 58,
+      "summary": "制作物を言語化して記録・批評し、次世代へ継承する営みを考察します。",
+      "relatedIds": [
+        "C025",
+        "C136",
+        "C137"
+      ],
+      "qualifications": [
+        "学芸員資格",
+        "司書資格"
+      ]
+    }
+  ]
+}
